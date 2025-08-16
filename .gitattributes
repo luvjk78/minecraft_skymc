@@ -1,0 +1,13 @@
+# ทำให้ไฟล์ตัวอักษรทั้งหมดเป็น LF ในรีโป
+* text=auto eol=lf
+
+# สคริปต์วินโดวส์ที่ควรเป็น CRLF ตอนเช็คเอาต์
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# ไบนารี (ห้ามแตะบรรทัด)
+*.jar binary
+*.png binary
+*.jpg binary
+*.zip binary

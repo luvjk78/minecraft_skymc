@@ -1,0 +1,10 @@
+info:
+  namespace: skyregui
+  dictionary-lang: "th"
+dictionary:
+  display-name-clear_all: "&cลบทั้งหมด"
+  display-name-confirm: "&aยืนยัน"
+  display-name-edit: "&eแก้ไขก่อนหน้า"
+  display-name-toggle_case: "&bA-a"
+  display-name-changepass: "&aเปลี่ยนรหัสผ่าน"
+  display-name-email: "&cEmail"

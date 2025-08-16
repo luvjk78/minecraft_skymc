@@ -1,0 +1,514 @@
+info:
+  namespace: skyregui
+items:
+  number0:
+    display_name: Zero
+    permission: 0_number
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/0.png
+  number1:
+    display_name: 1_
+    permission: 1_number
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/1.png
+  number2:
+    display_name: 2_
+    permission: 2_number
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/2.png
+  number3:
+    display_name: 3_
+    permission: 3_number
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/3.png
+  number4:
+    display_name: 4_
+    permission: 4_number
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/4.png
+  number5:
+    display_name: 5_
+    permission: 5_number
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/5.png
+  number6:
+    display_name: 6_
+    permission: 6_number
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/6.png
+  number7:
+    display_name: 7_
+    permission: 7_number
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/7.png
+  number8:
+    display_name: 8_
+    permission: 8_number
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/8.png
+  number9:
+    display_name: 9_
+    permission: 9_number
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/9.png
+  clear_all:
+    name: display-name-clear_all
+    permission: clear_all
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/clear_all.png
+  confirm:
+    name: display-name-confirm
+    permission: confirm.button
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/confirm.png
+  edit:
+    name: display-name-edit
+    permission: edit.button
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/edit.png
+  toggle_case:
+    name: display-name-toggle_case
+    permission: toggle_case.button
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/round_icon.png
+  changepass:
+    name: display-name-changepass
+    permission: changepass.button
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/changepass.png
+    lore:
+    - '&bสำหรับเปลี่ยนรหัสผ่าน &c[Email]&b'
+    - '&e***คลิกแล้ว &cGUI &eเด้งซ้ำให้กด &4ESC &eและพิมพ์ข้อความได้***'
+    - '&7อย่าลืมตรวจสอบข้อมูลของตนเองและทวนทุกครั้ง'
+  email:
+    name: display-name-email
+    permission: email.button
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/email.png
+    lore:
+    - '&bลงทะเบียน &c[Email]&b สำหรับกู้คืนรหัสผ่าน'
+    - '&e***คลิกแล้ว GUI เด้งซ้ำให้กด ESC และพิมพ์ข้อความได้***'
+    - '&7หากลืมรหัสผ่านที่ลงทะเบียนในการยืนยัน'
+    - '&cกรอก [Email] ที่ใช้งานจริงเท่านั้น!'
+    - '&cมิฉะนั้นจะกู้คืนไม่ได้(โปรดแจ้งแอดมิน)'
+  a:
+    display_name: A
+    permission: a.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/a.png
+  a_:
+    display_name: a
+    permission: a_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/a_.png
+
+  b:
+    display_name: B
+    permission: b.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/b.png
+  b_:
+    display_name: b
+    permission: b_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/b_.png
+
+  c:
+    display_name: C
+    permission: c.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/c.png
+  c_:
+    display_name: c
+    permission: c_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/c_.png
+
+  d:
+    display_name: D
+    permission: d.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/d.png
+  d_:
+    display_name: d
+    permission: d_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/d_.png
+
+  e:
+    display_name: E
+    permission: e.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/e.png
+  e_:
+    display_name: e
+    permission: e_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/e_.png
+
+  f:
+    display_name: F
+    permission: f.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/f.png
+  f_:
+    display_name: f
+    permission: f_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/f_.png
+
+  g:
+    display_name: G
+    permission: g.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/g.png
+  g_:
+    display_name: g
+    permission: g_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/g_.png
+
+  h:
+    display_name: H
+    permission: h.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/h.png
+  h_:
+    display_name: h
+    permission: h_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/h_.png
+
+  i:
+    display_name: I
+    permission: i.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/i.png
+  i_:
+    display_name: i
+    permission: i_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/i_.png
+
+  j:
+    display_name: J
+    permission: j.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/j.png
+  j_:
+    display_name: j
+    permission: j_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/j_.png
+
+  k:
+    display_name: K
+    permission: k.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/k.png
+  k_:
+    display_name: k
+    permission: k_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/k_.png
+
+  l:
+    display_name: L
+    permission: l.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/l.png
+  l_:
+    display_name: l
+    permission: l_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/l_.png
+
+  m:
+    display_name: M
+    permission: m.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/m.png
+  m_:
+    display_name: m
+    permission: m_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/m_.png
+
+  n:
+    display_name: N
+    permission: n.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/n.png
+  n_:
+    display_name: n
+    permission: n_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/n_.png
+
+  o:
+    display_name: O
+    permission: o.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/o.png
+  o_:
+    display_name: o
+    permission: o_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/o_.png
+
+  p:
+    display_name: P
+    permission: p.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/p.png
+  p_:
+    display_name: p
+    permission: p_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/p_.png
+
+  q:
+    display_name: Q
+    permission: q.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/q.png
+  q_:
+    display_name: q
+    permission: q_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/q_.png
+
+  r:
+    display_name: R
+    permission: r.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/r.png
+  r_:
+    display_name: r
+    permission: r_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/r_.png
+
+  s:
+    display_name: S
+    permission: s.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/s.png
+  s_:
+    display_name: s
+    permission: s_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/s_.png
+
+  t:
+    display_name: T
+    permission: t.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/t.png
+  t_:
+    display_name: t
+    permission: t_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/t_.png
+
+  u:
+    display_name: U
+    permission: u.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/u.png
+  u_:
+    display_name: u
+    permission: u_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/u_.png
+
+  v:
+    display_name: V
+    permission: v.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/v.png
+  v_:
+    display_name: v
+    permission: v_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/v_.png
+
+  w:
+    display_name: W
+    permission: w.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/w.png
+  w_:
+    display_name: w
+    permission: w_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/w_.png
+
+  x:
+    display_name: X
+    permission: x.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/x.png
+  x_:
+    display_name: x
+    permission: x_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/x_.png
+
+  y:
+    display_name: Y
+    permission: y.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/y.png
+  y_:
+    display_name: y
+    permission: y_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/y_.png
+
+  z:
+    display_name: Z
+    permission: z.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/z.png
+  z_:
+    display_name: z
+    permission: z_.icon
+    resource:
+      material: PAPER
+      generate: true
+      texture: item/z_.png
